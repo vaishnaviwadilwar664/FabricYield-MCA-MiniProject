@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.fabricyield.controller.LoginController"
+           prefWidth="900" prefHeight="620" styleClass="login-bg"
+           stylesheets="@../css/dark-theme.css">
+
+    <VBox alignment="CENTER" spacing="18" maxWidth="430" maxHeight="470" styleClass="login-card">
+        <padding><Insets top="34" right="36" bottom="34" left="36"/></padding>
+
+        <!-- Top Brand Pill -->
+        <Label text="TEXTILE QUALITY AND YIELD AI"
+               style="-fx-background-color: #EFF6FF; -fx-text-fill: #2563EB; -fx-font-size: 10.5px; -fx-font-weight: bold; -fx-padding: 5 12 5 12; -fx-background-radius: 20;"/>
+
+        <VBox alignment="CENTER" spacing="4">
+            <Label text="FABRICYIELD AI" styleClass="header-title"/>
+            <Label text="Offline Defect Inspection and Scrap Estimation" styleClass="sub-title"/>
+        </VBox>
+
+        <Separator/>
+
+        <VBox spacing="6" maxWidth="Infinity">
+            <Label text="Operator Username" styleClass="field-label"/>
+            <TextField fx:id="usernameField" text="admin" promptText="Enter username"/>
+        </VBox>
+
+        <VBox spacing="6" maxWidth="Infinity">
+            <Label text="Password" styleClass="field-label"/>
+            <PasswordField fx:id="passwordField" promptText="Enter password (admin123)"/>
+        </VBox>
+
+        <Label fx:id="errorLabel" text="" style="-fx-text-fill: #DC2626; -fx-font-size: 12px; -fx-font-weight: bold;" wrapText="true"/>
+
+        <Button text="LOGIN TO WORKSPACE" onAction="#handleLogin" maxWidth="Infinity" styleClass="primary-btn"/>
+
+        <Label text="Powered by OpenCV  |  Weka ML  |  MySQL 3NF" style="-fx-text-fill: #94A3B8; -fx-font-size: 11px;"/>
+    </VBox>
+</StackPane>
